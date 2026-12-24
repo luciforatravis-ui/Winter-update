@@ -1,2 +1,1 @@
-backrooms_vr.glb: {"author": "VTX (https://sketchfab.com/VTX_car)", "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)", "source": "https://sketchfab.com/3d-models/backrooms-vr-1a5c397f0a43408fa38b09ea5c041149", "title": "Backrooms VR"}
-free_lethal_ape_type_player_model.glb: {"author": "stvsr17 (https://sketchfab.com/stvsr17)", "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)", "source": "https://sketchfab.com/3d-models/free-lethal-ape-type-player-model-e8ab5cafe82947a9b7f838e52adef33a", "title": "Free lethal ape type player model"}
+made by tyekid
